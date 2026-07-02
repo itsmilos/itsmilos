@@ -1,16 +1,15 @@
-## Hi there 👋
+Hey there, I'm Milos👋
 
-<!--
-**itsmilos/itsmilos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Developer based in Bosnia and Herzegovina📍
 
-Here are some ideas to get you started:
+I design and develop modern, scalable web applications with a focus on performance, clean architecture, and great user experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My main tech stack is react, typescript, next, tailwind, node, express, postgreqsql, mongodb. 
+
+💻Currently:
+- Building personal and client projects
+- Learning software architecture and system design
+- Open to collaboration
+
+
+
