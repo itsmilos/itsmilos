@@ -1,8 +1,6 @@
 
 <h1>Hey there, I'm Milos 👋</h1>
 
-Full Stack Developer based in Bosnia and Herzegovina
-
 Full-stack developer. Building REST APIs, backend systems, and modern web applications with Next.js, React, and TypeScript.
 
 ## Tech Stack
