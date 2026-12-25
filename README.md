@@ -1,7 +1,7 @@
 
 <h1>Hey there, I'm Milos 👋</h1>
 
-Full-stack developer. Building REST APIs, backend systems, and modern web applications with Next.js, React, and TypeScript.
+Full-stack developer. Building RESTful APIs, backend systems, and modern web applications with Next.js, React, TypeScript and Python.
 
 ## Tech Stack
 
